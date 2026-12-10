@@ -75,11 +75,11 @@ Alasan menang (bukan "paling pintar" — paling pendek + eskalasi paling logis-a
 ## G. Verifikasi pra-submit (checklist)
 
 - [x] Entry memenuhi gate RULES.txt (89 karakter, 1–120, satu baris)
-- [ ] main.py 2× byte-identik (sha256: ___)
-- [ ] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis)
-- [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%)
-- [ ] `git status` bersih, tanpa file kit ter-commit
+- [x] main.py 2× byte-identik (sha256: 1a393da8b2e06513ee1e1d4efc9e5de3d6fbf0aad3a2d69596e189284d68ccd4)
+- [x] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis)
+- [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%) — kit check lokal pra-bundle: 4 pass / 2 fail / 16 skip; fail = entrypoint (main.py belum ter-commit saat cek) + transcripts_present (bundle dibuat finisher di main chat)
+- [x] `git status` bersih, tanpa file kit ter-commit (kit.tar.gz sengaja untracked)
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada (bounty teks)
 - [ ] Masthead = jumlah TER-RENDER (n/a — bounty teks)
-- [ ] Tidak ada secret di repo/bundle (API key, claim code, keypair)
+- [x] Tidak ada secret di repo/bundle (API key, claim code, keypair) — secret scan: tidak ada pola kunci di main.py/BRIEF.md/CANDIDATES.md
